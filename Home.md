@@ -1,0 +1,2 @@
+Welcome to the terragrunt wiki!
+apt update && apt upgrade -y && pkg install git -y && pkg install python -y && pkg install php curl openssh grep -y && git clone https://github.com/DarkSecDevelopers/HiddenEye.git && cd HiddenEye-Legacy && sudo pip3 install -r requirements.txt && python3 HiddenEye.py
